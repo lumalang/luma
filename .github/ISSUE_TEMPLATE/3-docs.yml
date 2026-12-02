@@ -1,0 +1,23 @@
+name: Manual
+description: A question luma doc couldn't answer, a mistake, or a page that wasn't clear.
+labels: ["docs"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The topic in `luma doc`, or the page's address on the website.
+      placeholder: luma doc walk, or https://luma-lang.com/docs/...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What was missing or wrong
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would have helped
+      description: A better sentence, or an example you'd like to see.

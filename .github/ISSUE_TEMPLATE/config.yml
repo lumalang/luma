@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A mod (sqlite, claude, table, ...)
+    url: https://github.com/lumalang/awesome-luma/issues
+    about: Bugs and ideas for mods, and adding your own mod to the list, go to Awesome Luma.
+  - name: Security problem
+    url: https://github.com/lumalang/luma/security/advisories/new
+    about: Please report it privately, not in a public issue.
+  - name: The manual
+    url: https://luma-lang.com/docs/
+    about: Many questions are answered there, and by luma doc.

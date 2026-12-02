@@ -1,0 +1,35 @@
+name: Unhelpful error message
+description: Luma's message didn't tell you what was wrong or how to fix it.
+labels: ["error message"]
+body:
+  - type: markdown
+    attributes:
+      value: Good error messages are part of the language, so these reports matter.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The first line of `luma help`.
+    validations:
+      required: true
+  - type: textarea
+    id: program
+    attributes:
+      label: What you wrote
+      render: luma
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: What Luma said
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What would have helped
+      description: What was actually wrong, and what message would have told you that.
+    validations:
+      required: true
